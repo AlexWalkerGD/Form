@@ -63,6 +63,11 @@ body * {
     border: 0px;
 }
 
+#form p{
+  font-size: 16px;
+  font-style:oblique;
+}
+
 
 /* social links */
 #social-links {
